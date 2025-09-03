@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applet — Custom Digital Solutions</title>
+  <meta name="description" content="We design and build high‑quality websites and applications tailored to your goals." />
+  <link rel="stylesheet" href="normalize.css"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Header (fixed) ===== -->
+  <div class="site">
+  <header class="header" role="banner">
+    <div class="container header__row">
+      <a class="logo" href="index.html" aria-label="Applet home">
+        <img class="logo__icon" src="assets/icons.png" alt="Applet logo" />
+        <span>Applet</span>
+      </a>
+      <div class="header-right">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+        <label for="nav-toggle" class="menu-toggle" aria-label="Open menu"></label>        
+        <nav class="nav" aria-label="Primary">
+          <div class="nav__wrap">
+            <ul class="nav__list">
+              <li><a href="#about">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contacts</a></li>
+            </ul>
+        
+            <aside class="nav__rail">
+              <a class="rail-link" href="https://x.com" target="_blank" rel="noopener"><img src="assets/Vector.png" alt=""></a>
+              <a class="rail-link" href="https://linkedin.com" target="_blank" rel="noopener"><img src="assets/Social_icon.png" alt=""></a>
+              <a class="rail-link" href="https://facebook.com" target="_blank" rel="noopener"><img src="assets/facebook.png" alt=""></a>
+              <a class="rail-link" href="https://github.com" target="_blank" rel="noopener"><img src="assets/github_icon.png" alt=""></a>
+        
+              <!-- переключатель темы как label к твоему #themeSwitch -->
+              <label class="theme-toggle" for="themeSwitch" aria-label="Toggle dark mode">
+                <span class="theme-icon" aria-hidden="true"></span>
+              </label>
+            </aside>
+          </div>
+        </nav>
+        
+        <label class="theme-toggle" aria-label="Toggle dark mode">
+          <input id="themeSwitch" type="checkbox">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main" tabindex="-1">
+    <!-- ===== Hero ===== -->
+    <section class="hero section container" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <div>
+          <h1 id="hero-title" class="hero__title">Custom Digital Solutions for Ambitious Brands</h1>
+          <p class="hero__lead">Tailoring approaches to unique needs, transforming ideas into exceptional digital experiences.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Contact Us</a>
+            <a class="btn btn--ghost btn-projects" href="projects.html">Projects</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <img src="assets/bg.png" alt="Minimal workspace and window — hero artwork" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Principles ===== -->
+    <section id="about" class="section container" aria-labelledby="principles-title">
+      <p class="section__eyebrow">Who we are</p>
+      <h2 id="principles-title" class="section__title">Our Guiding Principles</h2>
+      <p class="section__desc">We focus on what truly matters. Whether shaping workflows, making key decisions, or growing our team, these principles define everything we do.</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/face-content.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Empower Our Team</h3>
+          <p class="card__text">Recognize what drives our people. Provide the tools and support they need to thrive.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/hearticon.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Support and Elevate Each Other</h3>
+          <p class="card__text">Collaboration over competition. Growth comes from honesty, respect, and shared success.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/stars-02.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Take Pride in Excellence</h3>
+          <p class="card__text">Commit to quality in every project. Deliver nothing but the best—every time.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/message-smile-circle.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Put Customers First</h3>
+          <p class="card__text">Listen, understand, and exceed expectations. Their success is our success.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/flag-05.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Challenge the Impossible</h3>
+          <p class="card__text">Embrace complexity. Seek innovation. Boldly ask “What if?” and turn it into “Why not?”</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">
+            <img src = "assets/target-03.png" alt = ""/>
+          </div>
+          <h3 class="card__title">Master the Details</h3>
+          <p class="card__text">Excellence is in the little things. Every detail counts in building something remarkable.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section container">
+      <!-- Радиокнопки -->
+      <input type="radio" name="slider" id="t-1" checked>
+      <input type="radio" name="slider" id="t-2">
+      <input type="radio" name="slider" id="t-3">
+      <div class="t-slides">
+    <!-- Точки -->
+     <div class="t-dots" aria-label="Testimonials">
+      <label for="t-1" class="t-dot" aria-controls="t-1"></label>
+      <label for="t-2" class="t-dot" aria-controls="t-2"></label>
+      <label for="t-3" class="t-dot" aria-controls="t-3"></label>
+    </div>
+    <!-- Slide 1 -->
+    <article class="testimonial t-slide s1" aria-roledescription="slide" aria-label="1 of 3">
+      <div class = "testimonial__body">
+        <div class="testimonial__stars" aria-hidden="true">
+          <img src="assets/Stars.png" alt="5 out of 5 stars" height="20">
+        </div>
+        <p class="testimonial__text">Incredible attention to detail and professionalism. Our website turned out better than we imagined!</p>
+        <small>— <strong>Hana Saito</strong></small>
+        <p>Marketing Director, BrightWave</p>
+      </div>
+      <figure class="testimonial__media">
+        <img src="assets/image0_0_1.png" alt="Hana Saito portrait">
+      </figure>
+      <label class="t-prev" for="t-3" aria-label="Previous slide"></label>
+      <label class="t-next" for="t-2" aria-label="Next slide"></label>
+    </article>
+
+    <!-- Slide 2 -->
+    <article class="testimonial t-slide s2" aria-roledescription="slide" aria-label="2 of 3">
+      <div class = "testimonial__body">
+        <div class="testimonial__stars" aria-hidden="true">
+          <img src="assets/StarsDaniel.png" alt="5 out of 5 stars" height="20">
+        </div>
+        <p class="testimonial__text">Reliable, efficient, and creative. The best experience we've had with a development team.</p>
+        <small>— <strong>Daniel Foster</strong></small>
+        <p>Founder, ElevateApps</p>
+      </div>
+      <figure class="testimonial__media">
+        <img src="assets/Daniel.png" alt="Daniel Foster portrait">
+      </figure>
+      <label class="t-prev" for="t-1" aria-label="Previous slide"></label>
+      <label class="t-next" for="t-3" aria-label="Next slide"></label>
+    </article>
+
+    <!-- Slide 3 -->
+    <article class="testimonial t-slide s3" aria-roledescription="slide" aria-label="3 of 3">
+      <div class = "testimonial__body">
+        <div class="testimonial__stars" aria-hidden="true">
+          <img src="assets/Stars.png" alt="5 out of 5 stars" height="20">
+        </div>
+        <p class="testimonial__text">Seamless process and outstanding results! The team exceeded expectations at every step.</p>
+        <small>— <strong>Aoife Gallagher</strong></small>
+        <p>CTO, NexaTech</p>
+      </div>
+      <figure class="testimonial__media">
+        <img src="assets/Aoife.png" alt="Aoife Gallagher portrait">
+      </figure>
+      <label class="t-prev" for="t-2" aria-label="Previous slide"></label>
+      <label class="t-next" for="t-1" aria-label="Next slide"></label>
+    </article>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+    <!-- ===== Projects teaser ===== -->
+    <section class="section container projects-teaser" aria-labelledby="projects-title">
+      <p class="section__eyebrow">Latest projects</p>
+      <h2 id="projects-title" class="section__title">Innovations we’re proud of</h2>
+      <p class="section__desc">Explore our portfolio of innovative, tailored solutions delivering exceptional results for our clients.</p>
+
+      <div class="cards">
+        <article class="project-card">
+          <img src="assets/e-commerce.png" alt="E‑commerce Revolution preview"/>
+          <div class="project-card__body">
+            <p class="project-card__meta">Website</p>
+            <a class="project-card__title link-external" href="projects.html">E‑commerce Revolution</a>
+            <p class="project-card__desc">E-commerce Revolution: Built a dynamic store with seamless payments and recommendations.</p>
+            <div class="meta-row">
+              <span>6 weeks | Next.js | Stripe API</span>
+              <span>18 Jan 2024</span> 
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/edulearn.jpg" alt="EduLearn App preview"/>
+          <div class="project-card__body">
+            <p class="project-card__meta">Application</p>
+            <a class="project-card__title link-external" href="projects.html">EduLearn</a>
+            <p class="project-card__desc">Designed an e-learning platform featuring video lessons, quizzes, and progress tracking.</p>
+            <div class="meta-row">
+              <span>8 weeks | React Native | AWS</span>
+              <span>15 Jan 2024</span> 
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/urban.jpg" alt="Urban Ride Hub preview"/>
+          <div class="project-card__body">
+            <p class="project-card__meta">Website</p>
+            <a class="project-card__title link-external" href="projects.html">Urban Ride Hub</a>
+            <p class="project-card__desc">Created a bike rental site with real-time availability, routes, and membership management.</p>
+            <div class="meta-row">
+              <span>3 weeks | Angular | Google Maps API</span>
+              <span>20 Apr 2022</span> 
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="center" style="margin-top:50px;">
+        <a class="btn btn--primary" href="projects.html">View all projects</a>
+      </p>
+    </section>
+    <!-- ===== FAQ ===== -->
+    <div class="main-sections">
+    <section id="faq" class="section container faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="section__title">Frequently asked questions</h2>
+      <p class="section__desc">Answers to the most common questions about our services and processes.</p>
+
+      <div class="faq__item">
+        <details class="faq-item">
+          <summary>
+            <span class="q">Do you develop both websites and mobile apps?</span>
+            <span class="icon"></span>
+          </summary>
+          <p>
+            Yes, we specialize in developing both websites and mobile applications. Our team ensures that each project is tailored to meet your business goals, whether it’s a website, a web application, or a mobile app for iOS and Android.
+          </p>
+        </details>        
+      </div>
+      <div class="faq__item">
+        <details class="faq-item">
+          <summary>
+            <span class="q">How long does it take to develop a project?</span>
+            <span class="icon"></span>
+          </summary>
+          <p>
+            Project timelines vary based on scope, but we’ll share a clear plan and milestones after discovery.
+          </p>
+        </details>
+      </div>
+      <div class="faq__item">
+        <details class="faq-item">
+        <summary>
+        <span class="q">What technologies do you use?</span>
+        <span class="icon"></span>
+      </summary>
+        <p>We select a modern stack based on the problem — from React and Next.js to native mobile and cloud services.</p>
+      </details>
+      </div>
+      <div class="faq__item">
+        <details class="faq-item">
+        <summary>
+        <span class="q">Can you redesign an existing website or app?</span>
+        <span class="icon"></span>
+      </summary>
+        <p>Yes, I can help redesign an existing website or app by providing suggestions for improving its user interface (UI), user experience (UX), layout, color scheme, functionality, and overall design. Whether you're looking for a complete visual overhaul, minor tweaks, or a new feature, I can guide you through the process, recommend best practices, and help create mockups or prototypes.</p>
+      </details>
+      </div>
+      <div class="faq__item">
+        <details class="faq-item">
+          <summary>
+            <span class="q">Do you provide post‑launch support?</span>
+            <span class="icon"></span>
+          </summary>
+        <p>Yes, we offer maintenance, monitoring, and iterative improvements after launch.</p>
+      </details>
+      </div>
+      <div class="faq__item">
+        <details class="faq-item">
+          <summary>
+        <span class="q">How do I get a quote for my project?</span>
+        <span class="icon"></span>
+      </summary>
+        <p>Send us a brief at <a href="mailto:info@applet.com">info@applet.com</a> and we’ll reply with estimates.</p>
+      </details>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section container contact" aria-labelledby="contact-title">
+      <p class="section__eyebrow section_contact_us">Contact us</p>
+      <h1 id="contact-title" class="section_contact_us info">Let’s build something great together</h1>
+      <p class="section_contact_us section_text_contact">Have a project in mind? Reach out, and let’s bring your ideas to life.</p>
+
+      <div class="grid-4">
+        <div class="contact-card">
+          <div class="card__icon">
+            <img src = "assets/email_us.png" alt = ""/>
+          </div>
+          <div class="gap">
+          <h3 class="m0">Email us</h3>
+          <p>For inquiries, contact us.</p>
+          <p><a href="mailto:info@applet.com">info@applet.com</a></p>
+        </div>
+        </div>
+        <div class="contact-card">
+          <div class="card__icon">
+            <img src = "assets/chat_with_us.png" alt = ""/>
+          </div>
+          <div class="gap">
+            <h3 class="m0">Chat with us</h3>
+            <p>Get quick replies.</p>
+            <p><a href="mailto:support@applet.com">support@applet.com</a></p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="card__icon">
+            <img src = "assets/visit_us.png" alt = ""/>
+          </div>
+          <div class="gap">
+            <h3 class="m0">Visit us</h3>
+            <p>Visit our office HQ.</p>
+            <p><a target="_blank" rel="noopener" href="https://maps.google.com/?q=123+Innovation+Street,+San+Francisco,+CA+94105">123 Innovation Street, San Francisco, CA 94105</a></p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="card__icon">
+            <img src = "assets/call_us.png" alt = ""/>
+          </div>
+          <div class="gap">
+            <h3 class="m0">Call us</h3>
+            <p>Mon–Fri, 9 AM – 6 PM.</p>
+            <p><a href="tel:+14151234567">+1 (415) 123‑4567</a></p>
+          </div>  
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__row">
+      <small>© 2025 Applet. All rights reserved.</small>
+      <nav aria-label="Social">
+        <a target="_blank" rel="noopener" href="https://x.com"> 
+          <img src = "assets/Vector.png" alt = "" class="link-external"/>
+        </a>
+        <a target="_blank" rel="noopener" href="https://linkedin.com">
+          <img src = "assets/Social_icon.png" alt = "" class="link-external"/>
+        </a>   
+        <a target="_blank" rel="noopener" href="https://facebook.com">
+          <img src = "assets/facebook.png" alt = "" class="link-external"/>
+        </a>        
+        <a target="_blank" rel="noopener" href="https://github.com">
+          <img src = "assets/github_icon.png" alt = "" class="link-external"/>
+        </a>
+      </nav>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
