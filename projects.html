@@ -55,16 +55,18 @@
     <p class="section__eyebrow">Latest projects</p>
     <h1 class="section__title">Innovations we’re proud of</h1>
     <p class="section__desc">Explore our portfolio of innovative, tailored solutions delivering exceptional results for our clients.</p>
-
+    
     <div class="filters" role="tablist" aria-label="Project categories">
-      <a class="filter-link is-active" href="#">View all</a>
-      <a class="filter-link" href="#">Websites</a>
-      <a class="filter-link" href="#">Applications</a>
+      <button class="filter-link is-active" data-filter="All" type="button">View all</button>
+      <button class="filter-link" data-filter="Website" type="button">Websites</button>
+      <button class="filter-link" data-filter="Application" type="button">Applications</button>
     </div>
 
-    <section class="grid-projects" aria-label="Project list">
-      <!-- Repeatable card -->
-      <article class="project-card">
+    <section class="grid-projects" id="projects-grid" aria-label="Project list"></section>
+
+
+<!-- <section class="grid-projects" aria-label="Project list">
+  <article class="project-card">
   <img src="assets/urban.jpg" alt="Urban Ride Hub"/>
   <div class="project-card__body">
     <span class="project-card__meta">Website</span>
@@ -172,7 +174,7 @@
     </div>
   </div>
 </article>
-    </section>
+</section> -->
   </main>
   <button id="to-top" class="to-top" aria-label="Scroll to top">↑</button>
 
