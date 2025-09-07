@@ -1,5 +1,4 @@
 // 1) Burger menu: close on link click + on resize
-
 const navToggle = document.getElementById('nav-toggle');
 const nav = document.querySelector('.nav');
 
@@ -26,3 +25,17 @@ if (navToggle && nav) {
     }
   });
 }
+
+
+// 2) Scroll-to-top button
+const toTop = document.getElementById('to-top');
+if (toTop) {
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) toTop.classList.add('is-visible');
+    else toTop.classList.remove('is-visible');
+  });
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
