@@ -265,41 +265,56 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
 .meta-row span:last-child{ color:#94979C; font-size:.9em; }
 .section-divider{ border:none; height:1px; background:#e0e0e0; margin:40px auto; max-width:1200px; }
 
+/* filters */
 .filters {
   margin-bottom: 50px;
   display: flex;
-  gap: 24px; /* расстояние между ссылками */
-  border-bottom: 1px solid #e5e5e5; /* серая линия внизу */
-  padding-bottom: 8px; /* отступ, чтобы текст не прилипал к линии */
+  gap: 24px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 8px;
 }
 
-.filter-link {
-  position: relative;
+.filters .filter-link {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  padding: 0 0 6px 0;     /* нижний отступ под «подчёркивание» */
+  margin: 0;
+  font: inherit;          /* тот же шрифт, что и у текста */
+  color: #6b7280;
   font-weight: 500;
-  color: #6b7280; /* серый */
   text-decoration: none;
-  padding-bottom: 6px;
-  transition: color 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  transition: color .3s ease;
 }
 
-.filter-link:hover {
-  color: #6a38ff; /* фиолетовый при ховере */
+.filters .filter-link:hover {
+  color: #6a38ff;
 }
 
-.filter-link.is-active {
-  color: #6a38ff; /* активный фиолетовый */
+.filters .filter-link.is-active {
+  color: #6a38ff;
   font-weight: 600;
 }
 
-.filter-link.is-active::after {
+.filters .filter-link.is-active::after {
   content: "";
-  position:absolute;
+  position: absolute;
   left: 0;
   bottom: -9px;
   width: 100%;
   height: 3px;
-  background-color: #7F56D9; /* фиолетовая линия */
+  background-color: #7F56D9;
   border-radius: 1px;
+}
+
+/* доступность: фокус клавиатурой */
+.filters .filter-link:focus-visible {
+  outline: 2px solid #7F56D9;
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 /* Contacts */
