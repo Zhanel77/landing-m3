@@ -40,7 +40,6 @@ if (toTop) {
 }
 
 
-<<<<<<< HEAD
 // 3) Slider auto-rotate (t-1 / t-2 / t-3)
 (function initRadioSlider(){
   const ids = ['t-1','t-2','t-3'];
@@ -49,23 +48,10 @@ if (toTop) {
 
   let idx = inputs.findIndex(i => i.checked);
   if (idx < 0) idx = 0;
-=======
-(function initRadioSlider(){
-  const ids = ['t-1', 't-2', 't-3'];
-  const inputs = ids.map(id => document.getElementById(id).filter(Boolean));
-  if (inputs.length < 2) return;
-  let idx = inputs.finsIndex( i => i.checked);
-  if (idx < 0) {
-    idx = 0;
-    inputs[idx].checked = true;
-  }
-
->>>>>>> cadb49383b7797b094d490a6535b441b58749791
   let paused = false;
   let timerId = null;
 
   function next(){
-<<<<<<< HEAD
     if (paused) return;
     idx = (idx + 1) % inputs.length;
     inputs[idx].checked = true;
@@ -103,27 +89,3 @@ const themeSwitch = document.getElementById('themeSwitch');
   });
 })();
 
-=======
-    if(paused) return; 
-    idx = (idx + 1) % inputs.length
-  }
-
-  function start() {
-    stop();
-    timerId = setInterval(timerId);
-  }
-
-  function stop() { 
-    if(timerId) clearInterval(timerId); 
-  }
-  
-  const sliderSection = document.querySelector('.t-slides');
-  if(sliderSection) {
-    sliderSection.addEventListener('mouseenter', () => { paused = true; });
-    sliderSection.addEventListener('mouseleave', () => { paused = false; });
-    sliderSection.addEventListener('touchstart', () => { paused = true; });
-    sliderSection.addEventListener('touchend', () => { paused = false; });
-  }
-  start();
-})();
->>>>>>> cadb49383b7797b094d490a6535b441b58749791
