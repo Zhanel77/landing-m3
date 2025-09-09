@@ -61,7 +61,7 @@ function formatTech(meta){
 function formatDuration(days){
   if (!Number.isFinite(days)) return '';
   const d = Math.max(1, Math.round(days));
-  if (d < 7) return `${d} ${pluralEN(d, 'day','days','days')}`; 
+  if (d < 7) return `${d} ${pluralEn(d, 'day','days','days')}`; 
   if (d < 30) {
     const w = Math.round(d / 7);
     return `${w} week${w === 1 ? '' : 's'}`;
