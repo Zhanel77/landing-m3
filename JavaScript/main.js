@@ -96,11 +96,11 @@ const themeSwitch = document.getElementById('themeSwitch');
   if (!wrap) return;
 
   fetch('json/projects.json')
-    .then(r => r.json())
+    .then(response => response.json())
     .then(list => {
       // Перемешать и взять 3
-      const shuffled = [...list].sort(() => Math.random() - 0.5).slice(0, 3);
-      wrap.innerHTML = shuffled.map(projectToCard).join('');
+      const threeRandom = [...list].sort(() => Math.random() - 0.5).slice(0, 3);
+      wrap.innerHTML = threeRandom.map(projectToCard).join('');
     })
     .catch(console.error);
 
