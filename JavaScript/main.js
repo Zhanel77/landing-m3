@@ -89,7 +89,6 @@ const themeSwitch = document.getElementById('themeSwitch');
   });
 })();
 
-
 // 5) Random Projects (главная)
 //    — берём из /projects.json, показываем 3 случайных
 (function renderRandomProjects(){
