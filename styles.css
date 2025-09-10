@@ -615,7 +615,8 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
       padding: 20px 20px 40px;
     }
     .testimonial__text{ font-size:25px; line-height:1.35; gap:30px; }
-    .testimonial__media{ height:220px;height: auto;  }
+    .testimonial__media{ height:220px;height: auto; aspect-ratio: 16 / 15; }
+    .testimonial__media img { width:100%; height:100%; object-fit:cover; }
     .testimonial__body strong {
       font-size: 20px;      
       font-weight: 800;     
@@ -739,7 +740,9 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
 
   /* Testimonials */
   .testimonial {
-    grid-template-columns: 1fr; /* картинка под текстом */
+    display: flex;
+    align-items: stretch;  
+    grid-template-columns: 1.25fr 0.95fr;
     min-height: auto;
   }
   .testimonial__body{
@@ -752,6 +755,12 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
   }
   .testimonial__media {
     height: 280px; /* адаптивная высота картинки */
+    display: flex;
+  }
+  .testimonial__media img{
+    width: 100%;
+    height: 100%;            
+    object-fit: cover;       
   }
   
   /* Projects preview (на главной) */
@@ -766,7 +775,7 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
     gap: 20px;
   }
 
-  .t-dots{ left:16px; bottom:12px; margin-bottom: 295px; }
+  .t-dots{ left:16px; bottom:12px; margin-bottom: 120px; }
 
   /* FAQ */
   .faq {
