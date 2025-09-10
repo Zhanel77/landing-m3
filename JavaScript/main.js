@@ -145,7 +145,7 @@ const themeSwitch = document.getElementById('themeSwitch');
   }
 
   function imageFromTitle(title=''){
-    // примеры: Urban Ride Hub -> urban.jpg; E-commerce Revolution -> e-commerce.png;
+   
     const t = title.toLowerCase();
     if (t.includes('urban')) return 'urban.jpg';
     if (t.includes('fitness')) return 'fitness.jpg';

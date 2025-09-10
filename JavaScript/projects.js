@@ -52,12 +52,14 @@ function renderList(list){
   `).join('');
 }
 
+// Форматирование списка технологий через разделитель |
 function formatTech(meta){
   if (!meta) return '';
   const techs = Array.isArray(meta.technologies) ? meta.technologies.join(' | ') : '';
   return techs ? ` | ${techs}` : '';
 }
 
+// Форматирование длительности проекта (дни → недели/месяцы)
 function formatDuration(days){
   if (!Number.isFinite(days)) return '';
   const d = Math.max(1, Math.round(days));
@@ -70,6 +72,7 @@ function formatDuration(days){
   return `${m} month${m === 1 ? '' : 's'}`;
 }
 
+// Выбор правильной формы слова (для дней)
 function pluralEn(n, one, few, many){
   const mod10 = n % 10, mod100 = n % 100;
   if (mod10 === 1 && mod100 !== 11) return one;
@@ -77,6 +80,7 @@ function pluralEn(n, one, few, many){
   return many;
 }
 
+// Определение картинки по ключевым словам в названии проекта
 function imageFromTitle(title=''){
   const t = title.toLowerCase();
   if (t.includes('urban')) return 'urban.jpg';
@@ -91,6 +95,7 @@ function imageFromTitle(title=''){
   return 'e-commerce.png';
 }
 
+// Экранирование HTML-спецсимволов (безопасность от XSS)
 function escapeHTML(s=''){
   return String(s).replace(/[&<>"']/g, (m) => (
     { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]
