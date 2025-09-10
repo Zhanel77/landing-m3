@@ -165,3 +165,20 @@ const themeSwitch = document.getElementById('themeSwitch');
     ));
   }
 })();
+
+// 6) FAQ accordion: allow only one open at a time
+(function initFaqSingleOpen() {
+  const items = document.querySelectorAll('.faq-item'); // <details class="faq-item">
+
+  if (!items.length) return;
+
+  items.forEach((el) => {
+    el.addEventListener('toggle', () => {
+      if (!el.open) return; // если закрыли этот — ничего не делаем
+      // закрываем все остальные
+      items.forEach((other) => {
+        if (other !== el && other.open) other.open = false;
+      });
+    });
+  });
+})();

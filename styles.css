@@ -649,13 +649,13 @@ input[name="slider"]{ position:absolute; opacity:0; pointer-events:none; }
     .faq .faq__item{ padding:16px 0; }
     .faq-item summary .q {
       color: var(--ink);   /* вопрос */
-      font-weight: 600; /* можно чуть жирнее, чтобы выделялся */
+      font-weight: 600; 
     }
     
     .faq-item p {
-      color: #535862;   /* ответ */
-      margin-top: 8px;  /* небольшой зазор после вопроса */
-      line-height: 1.5; /* читаемость */
+      color: #535862;  
+      margin-top: 8px;  
+      line-height: 1.5; 
     }
 
     .section__eyebrow{ font-size:15px; }
